@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+questions.csv
+answers.csv
+venv/
+.venv/

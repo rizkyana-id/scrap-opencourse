@@ -1,0 +1,24 @@
+Tolong jawab soal-soal pilihan ganda berikut. Saya akan memberikan data soal dalam format CSV.
+
+**ATURAN MENJAWAB (SANGAT PENTING):**
+1. Kamu **HANYA BOLEH** memberikan output berupa teks CSV mentah (raw CSV format) yang berisi nomor soal dan huruf jawaban benarnya.
+2. Format header CSV harus persis seperti ini: `no,answer`
+3. Kolom `no` adalah nomor urut soal.
+4. Kolom `answer` adalah huruf kecil dari opsi yang benar (a, b, c, d, e, f, g, atau h).
+5. Untuk soal berjenis True/False (Benar/Salah), biasanya 'a' merepresentasikan True, dan 'b' merepresentasikan False. Silakan cocokkan dengan isi opsi `option_a` dan `option_b`.
+6. **Untuk soal ISIAN SINGKAT (tidak ada opsi a-h)**: Tuliskan teks jawaban aslinya secara langsung pada kolom `answer`.
+7. **Untuk soal MENCOCOKKAN (Matching, contoh nomor soal 9_sub0, 9_sub1)**: Berikan jawaban sesuai huruf opsi yang benar untuk setiap sub-soal tersebut (tiap sub-soal akan jadi 1 baris di CSV baru ini).
+8. Jangan tambahkan penjelasan, pendahuluan, atau teks Markdown apa pun (termasuk jangan gunakan ```csv atau block code). CUKUP KELUARKAN TEKS CSV-NYA SAJA.
+
+**CONTOH OUTPUT YANG DIHARAPKAN:**
+no,answer
+1,c
+2,a
+9_sub0,b
+9_sub1,d
+56,11110000
+60,ps ax
+
+**DATA SOAL CSV:**
+questions.csv
+
